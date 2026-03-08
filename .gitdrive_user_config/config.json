@@ -1,0 +1,12 @@
+{
+  "defaultRepo": {
+    "owner": "xuserx-ao",
+    "repo": "Xp"
+  },
+  "displayName": "My Drive",
+  "viewMode": "grid",
+  "sortBy": "name",
+  "sortOrder": "asc",
+  "showHiddenFiles": false,
+  "uploadLimitMB": 100
+}
